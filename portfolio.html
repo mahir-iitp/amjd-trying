@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Amjad Sarkar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Amjad Sarkar</h2>
+                <span class="brand-subtitle">Architecture Designer</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">My Portfolio</h1>
+            <p class="page-subtitle">A collection of my architectural projects and design explorations</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <section class="portfolio-filters-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="landscape">Landscape</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="portfolio-grid">
+                <!-- Project 1 - Residential -->
+                <div class="portfolio-card" data-category="residential" data-aos="fade-up">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600" alt="Modern Villa">
+                        <div class="portfolio-overlay">
+                            <h3>Modern Villa Design</h3>
+                            <p>Contemporary residential architecture</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project1')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Commercial -->
+                <div class="portfolio-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600" alt="Office Complex">
+                        <div class="portfolio-overlay">
+                            <h3>Corporate Office Space</h3>
+                            <p>Modern workspace design</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project2')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - Landscape -->
+                <div class="portfolio-card" data-category="landscape" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1449824913935-9a10bd0e0872?w=600" alt="Garden Design">
+                        <div class="portfolio-overlay">
+                            <h3>Urban Garden Landscape</h3>
+                            <p>Eco-friendly landscape design</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project3')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Residential -->
+                <div class="portfolio-card" data-category="residential" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Apartment">
+                        <div class="portfolio-overlay">
+                            <h3>Luxury Apartment Complex</h3>
+                            <p>High-end residential architecture</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project4')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 - Commercial -->
+                <div class="portfolio-card" data-category="commercial" data-aos="fade-up" data-aos-delay="400">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600" alt="Shopping Mall">
+                        <div class="portfolio-overlay">
+                            <h3>Retail Complex Design</h3>
+                            <p>Commercial shopping complex</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project5')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 - Landscape -->
+                <div class="portfolio-card" data-category="landscape" data-aos="fade-up" data-aos-delay="500">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Park Design">
+                        <div class="portfolio-overlay">
+                            <h3>Community Park</h3>
+                            <p>Public space landscape design</p>
+                            <button class="btn btn-view" onclick="openProjectModal('project6')">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Amjad Sarkar</h3>
+                    <p class="footer-about">Designing spaces that inspire and transform lives.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Behance</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Amjad Sarkar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
